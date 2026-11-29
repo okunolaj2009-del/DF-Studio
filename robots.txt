@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://dfplusstudio.com.ng/sitemap.xml
